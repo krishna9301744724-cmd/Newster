@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "225923726956",
+    "project_id": "newster-dd4bd",
+    "storage_bucket": "newster-dd4bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225923726956:android:4389a94a67443f2bb72249",
+        "android_client_info": {
+          "package_name": "com.newster.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "225923726956-tnqb610dk2k8soj1hchrucmbn4og78ph.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEkjH9B1tOqUvDlce4eSxSqiqj0LTUndI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "225923726956-tnqb610dk2k8soj1hchrucmbn4og78ph.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
